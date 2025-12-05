@@ -1,0 +1,8 @@
+{
+  "name": "AppSocialeMoney (ASM)",
+  "description": "A minimalist, monetize-your-time social platform combining chat, education, and rewards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
